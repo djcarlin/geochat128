@@ -43,6 +43,15 @@ that lives in your REU.
 - When connecting fails because the Ultimate has no network address, it says so ("cable? Wi-Fi?").
 - Tab names get shorter as windows open, so all 8 tabs always fit on the 640-pixel line.
 
+## Where to chat
+
+Two Commodore channels you can join. Enter the server, port and channel in **settings**:
+
+| Channel | Server | Port |
+|---|---|---|
+| #c-64 | open.ircnet.net (IRCnet) | 6667 |
+| #c64friends | irc.libera.chat (Libera.Chat) | 6667 |
+
 ## Requirements
 
 - A **Commodore 128** with an 80-column monitor. A 64 KB VDC (C128DCR or upgraded) is optional: it enables
